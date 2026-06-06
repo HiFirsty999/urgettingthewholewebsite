@@ -1,0 +1,21 @@
+h1 {
+    font-family: sans-serif;
+    text-align: center;
+    text-decoration: underline;
+}
+
+#MainPic {
+    cursor: pointer;
+
+    transition-property: all;
+    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    transition-duration: 2s;
+}
+
+#MainPic:hover {
+    transform: scale(1.02);
+}
+
+#MainPic:active {
+    transform: scale(0.98);
+}
